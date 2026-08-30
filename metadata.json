@@ -1,0 +1,6 @@
+{
+  "name": "BH Notícias",
+  "description": "Portal de notícias de Belo Horizonte, Minas Gerais, Brasil e do mundo, com informação em tempo real e automação editorial com IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
